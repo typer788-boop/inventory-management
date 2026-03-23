@@ -1,0 +1,9 @@
+node_modules/
+dist/
+debug.log
+*.log
+# 同一フォルダ内の他プロジェクト（在庫管理リポジトリでは追跡しない）
+在庫管理App作成関係/
+生産管理App作成関係/
+整備計画App関連/
+zaiko/
